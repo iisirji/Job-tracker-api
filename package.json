@@ -1,0 +1,1 @@
+{"description":"REST API for tracking job applications — Node.js stdlib only, JWT auth, CRUD with a status pipeline","engines":{"node":">=18"},"license":"MIT","main":"src/app.js","name":"job-tracker-api","scripts":{"start":"node src/app.js","test":"node --test tests/*.test.js"},"version":"1.0.0"}
